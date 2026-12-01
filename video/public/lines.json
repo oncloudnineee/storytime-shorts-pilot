@@ -1,0 +1,56 @@
+{
+  "voice": "af_heart",
+  "speed": 1.1,
+  "sampleRate": 24000,
+  "duration": 23.235,
+  "lines": [
+    {
+      "index": 0,
+      "text": "I was working the register when an old man tried to pay for one coffee with a hundred-dollar bill.",
+      "start": 0.15,
+      "end": 5.246
+    },
+    {
+      "index": 1,
+      "text": "My manager snatched it, held it up to the light, and said, \"We don't take fake money here.\"",
+      "start": 5.496,
+      "end": 9.883
+    },
+    {
+      "index": 2,
+      "text": "He just smiled and walked out.",
+      "start": 10.183,
+      "end": 11.623
+    },
+    {
+      "index": 3,
+      "text": "The next morning, he came back. In a suit.",
+      "start": 12.073,
+      "end": 14.124
+    },
+    {
+      "index": 4,
+      "text": "Turns out, he owns the whole chain.",
+      "start": 14.424,
+      "end": 16.25
+    },
+    {
+      "index": 5,
+      "text": "He looked at my manager and said, \"Still think it's fake?\"",
+      "start": 16.55,
+      "end": 19.26
+    },
+    {
+      "index": 6,
+      "text": "Then he handed me her name tag.",
+      "start": 19.71,
+      "end": 21.197
+    },
+    {
+      "index": 7,
+      "text": "I'm the manager now.",
+      "start": 21.547,
+      "end": 22.635
+    }
+  ]
+}

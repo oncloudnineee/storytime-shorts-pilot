@@ -1,0 +1,650 @@
+[
+  {
+    "text": "I",
+    "startMs": 60,
+    "endMs": 180,
+    "timestampMs": 120,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " was",
+    "startMs": 180,
+    "endMs": 260,
+    "timestampMs": 220,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " working",
+    "startMs": 260,
+    "endMs": 740,
+    "timestampMs": 500,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " the",
+    "startMs": 740,
+    "endMs": 940,
+    "timestampMs": 840,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " register",
+    "startMs": 940,
+    "endMs": 1710,
+    "timestampMs": 1325,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " when",
+    "startMs": 1710,
+    "endMs": 1810,
+    "timestampMs": 1760,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " an",
+    "startMs": 1810,
+    "endMs": 1950,
+    "timestampMs": 1880,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " old",
+    "startMs": 1950,
+    "endMs": 2170,
+    "timestampMs": 2060,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " man",
+    "startMs": 2170,
+    "endMs": 2400,
+    "timestampMs": 2285,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " tried",
+    "startMs": 2400,
+    "endMs": 2700,
+    "timestampMs": 2550,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " to",
+    "startMs": 2700,
+    "endMs": 2860,
+    "timestampMs": 2780,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " pay",
+    "startMs": 2860,
+    "endMs": 3000,
+    "timestampMs": 2930,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " for",
+    "startMs": 3000,
+    "endMs": 3200,
+    "timestampMs": 3100,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " one",
+    "startMs": 3200,
+    "endMs": 3440,
+    "timestampMs": 3320,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " coffee",
+    "startMs": 3440,
+    "endMs": 4080,
+    "timestampMs": 3760,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " with",
+    "startMs": 4080,
+    "endMs": 4080,
+    "timestampMs": 4080,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " a",
+    "startMs": 4080,
+    "endMs": 4160,
+    "timestampMs": 4120,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " hundred-dollar",
+    "startMs": 4160,
+    "endMs": 4880,
+    "timestampMs": 4520,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " bill.",
+    "startMs": 4880,
+    "endMs": 5360,
+    "timestampMs": 5120,
+    "confidence": 1,
+    "line": 0
+  },
+  {
+    "text": " My",
+    "startMs": 5360,
+    "endMs": 5520,
+    "timestampMs": 5440,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " manager",
+    "startMs": 5520,
+    "endMs": 5860,
+    "timestampMs": 5690,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " snatched",
+    "startMs": 5860,
+    "endMs": 6310,
+    "timestampMs": 6085,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " it,",
+    "startMs": 6310,
+    "endMs": 6550,
+    "timestampMs": 6430,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " held",
+    "startMs": 6550,
+    "endMs": 6860,
+    "timestampMs": 6705,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " it",
+    "startMs": 6860,
+    "endMs": 6920,
+    "timestampMs": 6890,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " up",
+    "startMs": 6920,
+    "endMs": 6970,
+    "timestampMs": 6945,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " to",
+    "startMs": 6970,
+    "endMs": 7080,
+    "timestampMs": 7025,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " the",
+    "startMs": 7080,
+    "endMs": 7310,
+    "timestampMs": 7195,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " light,",
+    "startMs": 7310,
+    "endMs": 7680,
+    "timestampMs": 7495,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " and",
+    "startMs": 7680,
+    "endMs": 7990,
+    "timestampMs": 7835,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " said,",
+    "startMs": 7990,
+    "endMs": 8570,
+    "timestampMs": 8280,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " \"We",
+    "startMs": 8570,
+    "endMs": 8620,
+    "timestampMs": 8595,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " don't",
+    "startMs": 8620,
+    "endMs": 8870,
+    "timestampMs": 8745,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " take",
+    "startMs": 8870,
+    "endMs": 9070,
+    "timestampMs": 8970,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " fake",
+    "startMs": 9070,
+    "endMs": 9230,
+    "timestampMs": 9150,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " money",
+    "startMs": 9230,
+    "endMs": 9520,
+    "timestampMs": 9375,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " here.\"",
+    "startMs": 9520,
+    "endMs": 9750,
+    "timestampMs": 9635,
+    "confidence": 1,
+    "line": 1
+  },
+  {
+    "text": " He",
+    "startMs": 10000,
+    "endMs": 10210,
+    "timestampMs": 10105,
+    "confidence": 1,
+    "line": 2
+  },
+  {
+    "text": " just",
+    "startMs": 10210,
+    "endMs": 10510,
+    "timestampMs": 10360,
+    "confidence": 1,
+    "line": 2
+  },
+  {
+    "text": " smiled",
+    "startMs": 10510,
+    "endMs": 10840,
+    "timestampMs": 10675,
+    "confidence": 1,
+    "line": 2
+  },
+  {
+    "text": " and",
+    "startMs": 10840,
+    "endMs": 11050,
+    "timestampMs": 10945,
+    "confidence": 1,
+    "line": 2
+  },
+  {
+    "text": " walked",
+    "startMs": 11050,
+    "endMs": 11460,
+    "timestampMs": 11255,
+    "confidence": 1,
+    "line": 2
+  },
+  {
+    "text": " out.",
+    "startMs": 11460,
+    "endMs": 11920,
+    "timestampMs": 11690,
+    "confidence": 1,
+    "line": 2
+  },
+  {
+    "text": " The",
+    "startMs": 12110,
+    "endMs": 12110,
+    "timestampMs": 12110,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " next",
+    "startMs": 12110,
+    "endMs": 12360,
+    "timestampMs": 12235,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " morning,",
+    "startMs": 12360,
+    "endMs": 12850,
+    "timestampMs": 12605,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " he",
+    "startMs": 12850,
+    "endMs": 12920,
+    "timestampMs": 12885,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " came",
+    "startMs": 12920,
+    "endMs": 13160,
+    "timestampMs": 13040,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " back.",
+    "startMs": 13160,
+    "endMs": 13580,
+    "timestampMs": 13370,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " In",
+    "startMs": 13580,
+    "endMs": 13720,
+    "timestampMs": 13650,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " a",
+    "startMs": 13720,
+    "endMs": 13790,
+    "timestampMs": 13755,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " suit.",
+    "startMs": 13790,
+    "endMs": 14060,
+    "timestampMs": 13925,
+    "confidence": 1,
+    "line": 3
+  },
+  {
+    "text": " Turns",
+    "startMs": 14320,
+    "endMs": 14640,
+    "timestampMs": 14480,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " out,",
+    "startMs": 14640,
+    "endMs": 15080,
+    "timestampMs": 14860,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " he",
+    "startMs": 15080,
+    "endMs": 15120,
+    "timestampMs": 15100,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " owns",
+    "startMs": 15120,
+    "endMs": 15340,
+    "timestampMs": 15230,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " the",
+    "startMs": 15340,
+    "endMs": 15530,
+    "timestampMs": 15435,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " whole",
+    "startMs": 15530,
+    "endMs": 15850,
+    "timestampMs": 15690,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " chain.",
+    "startMs": 15850,
+    "endMs": 16170,
+    "timestampMs": 16010,
+    "confidence": 1,
+    "line": 4
+  },
+  {
+    "text": " He",
+    "startMs": 16520,
+    "endMs": 16580,
+    "timestampMs": 16550,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " looked",
+    "startMs": 16580,
+    "endMs": 16870,
+    "timestampMs": 16725,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " at",
+    "startMs": 16870,
+    "endMs": 16990,
+    "timestampMs": 16930,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " my",
+    "startMs": 16990,
+    "endMs": 17110,
+    "timestampMs": 17050,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " manager",
+    "startMs": 17110,
+    "endMs": 17520,
+    "timestampMs": 17315,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " and",
+    "startMs": 17520,
+    "endMs": 17750,
+    "timestampMs": 17635,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " said,",
+    "startMs": 17750,
+    "endMs": 18240,
+    "timestampMs": 17995,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " \"Still",
+    "startMs": 18240,
+    "endMs": 18400,
+    "timestampMs": 18320,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " think",
+    "startMs": 18400,
+    "endMs": 18660,
+    "timestampMs": 18530,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " it's",
+    "startMs": 18660,
+    "endMs": 18880,
+    "timestampMs": 18770,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " fake?\"",
+    "startMs": 18880,
+    "endMs": 19190,
+    "timestampMs": 19035,
+    "confidence": 1,
+    "line": 5
+  },
+  {
+    "text": " Then",
+    "startMs": 19520,
+    "endMs": 19800,
+    "timestampMs": 19660,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " he",
+    "startMs": 19800,
+    "endMs": 19940,
+    "timestampMs": 19870,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " handed",
+    "startMs": 19940,
+    "endMs": 20360,
+    "timestampMs": 20150,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " me",
+    "startMs": 20360,
+    "endMs": 20500,
+    "timestampMs": 20430,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " her",
+    "startMs": 20500,
+    "endMs": 20710,
+    "timestampMs": 20605,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " name",
+    "startMs": 20710,
+    "endMs": 20990,
+    "timestampMs": 20850,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " tag.",
+    "startMs": 20990,
+    "endMs": 21440,
+    "timestampMs": 21215,
+    "confidence": 1,
+    "line": 6
+  },
+  {
+    "text": " I'm",
+    "startMs": 21570,
+    "endMs": 21720,
+    "timestampMs": 21645,
+    "confidence": 1,
+    "line": 7
+  },
+  {
+    "text": " the",
+    "startMs": 21720,
+    "endMs": 21930,
+    "timestampMs": 21825,
+    "confidence": 1,
+    "line": 7
+  },
+  {
+    "text": " manager",
+    "startMs": 21930,
+    "endMs": 22420,
+    "timestampMs": 22175,
+    "confidence": 1,
+    "line": 7
+  },
+  {
+    "text": " now.",
+    "startMs": 22420,
+    "endMs": 22960,
+    "timestampMs": 22690,
+    "confidence": 1,
+    "line": 7
+  }
+]

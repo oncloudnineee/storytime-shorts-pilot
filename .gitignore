@@ -1,0 +1,4 @@
+node_modules/
+.claude/
+*.blend1
+video/out/
